@@ -1,0 +1,16 @@
+{
+  "name": "Caleb & Shaun's Wedding",
+  "short_name": "C & S Wedding",
+  "description": "You are invited to the wedding of Caleb Alicabo and Shaun Trisha Joy Balansag",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F2EB",
+  "theme_color": "#5A3A22",
+  "icons": [
+    {
+      "src": "/images/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
